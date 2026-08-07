@@ -225,7 +225,7 @@ export default function ChatApp() {
         </div>
 
         {/* New chat */}
-        <div className="p-3 border-t border-slate-100">
+        <div className="p-3 border-t border-slate-100 space-y-1">
           <button
             onClick={() => setMessages([])}
             className="w-full px-3 py-2 text-sm text-slate-500 hover:text-slate-700 hover:bg-slate-50 rounded-lg transition-colors flex items-center gap-2"
@@ -235,6 +235,15 @@ export default function ChatApp() {
             </svg>
             New conversation
           </button>
+          <a
+            href="/rooms"
+            className="w-full px-3 py-2 text-sm text-slate-500 hover:text-slate-700 hover:bg-slate-50 rounded-lg transition-colors flex items-center gap-2"
+          >
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m6-1.13a4 4 0 10-4-4 4 4 0 004 4zm6-6a3 3 0 11-3 3M8 7a3 3 0 11-3 3" />
+            </svg>
+            Meeting Room Booking
+          </a>
         </div>
       </aside>
 
